@@ -1,36 +1,48 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Premium Pokémon Vault
 
-## Getting Started
+A beautiful, interactive collector dashboard tracking the most premium Pokémon cards on earth.
 
-First, run the development server:
+## Stack
+- Next.js App Router
+- TypeScript
+- Tailwind CSS
+- Framer Motion
+- Lucide React
+
+## Features
+- Premium dark-mode-first collector UI
+- Interactive ranking engine with adjustable collector priorities
+- Spotlight vault for elite cards
+- Market pulse / grail index visual
+- Responsive layout for mobile, tablet, and desktop
+- SEO metadata and polished card visuals
+
+## Local development
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Production build
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run build
+npm run start
+```
 
-## Learn More
+## Deploy to GitHub and Vercel
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+git add .
+git commit -m "feat: build premium pokemon vault"
+gh repo create pokemon-premium-cards --public --source .
+git push -u origin main
+vercel --prod --yes
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Notes
+- Market values are illustrative ranges based on public collector lore.
+- The site is designed as a luxury-style watchlist, not a live pricing oracle.
